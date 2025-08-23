@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 
-
+// TODO :- organize this code properly
 const ProductCard = ({ image, title }) => {
   return (
     <div className='product-card'>
