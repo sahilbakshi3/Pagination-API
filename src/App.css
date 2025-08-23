@@ -20,4 +20,33 @@
 .product-conatiner {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pagination {
+  margin: 20px 0;
+}
+
+.pagination button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination button.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.page-info {
+  margin: 10px 0;
+  color: #666;
 }
